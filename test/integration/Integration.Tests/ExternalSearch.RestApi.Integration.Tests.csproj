@@ -56,6 +56,21 @@
     <EmbeddedResource Include="..\..\..\docs\samples\cro-ireland\cro-process-script.js" Link="Samples\cro-process-script.js" LogicalName="Samples.cro-process-script.js" />
     <EmbeddedResource Include="..\..\..\docs\samples\bolagsverket-sweden\bolagsverket-process-script.js" Link="Samples\bolagsverket-process-script.js" LogicalName="Samples.bolagsverket-process-script.js" />
     <EmbeddedResource Include="..\..\..\docs\samples\sudreg-croatia\sudreg-process-script.js" Link="Samples\sudreg-process-script.js" LogicalName="Samples.sudreg-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\sos-colorado\colorado-process-script.js" Link="Samples\colorado-process-script.js" LogicalName="Samples.colorado-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\sots-connecticut\connecticut-process-script.js" Link="Samples\connecticut-process-script.js" LogicalName="Samples.connecticut-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\dos-new-york\newyork-process-script.js" Link="Samples\newyork-process-script.js" LogicalName="Samples.newyork-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\sos-oregon\oregon-process-script.js" Link="Samples\oregon-process-script.js" LogicalName="Samples.oregon-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\dos-pennsylvania\pennsylvania-process-script.js" Link="Samples\pennsylvania-process-script.js" LogicalName="Samples.pennsylvania-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\comptroller-texas\texas-process-script.js" Link="Samples\texas-process-script.js" LogicalName="Samples.texas-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\orgbook-british-columbia\orgbook-process-script.js" Link="Samples\orgbook-process-script.js" LogicalName="Samples.orgbook-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\asic-australia\asic-process-script.js" Link="Samples\asic-process-script.js" LogicalName="Samples.asic-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\oric-australia\oric-process-script.js" Link="Samples\oric-process-script.js" LogicalName="Samples.oric-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\egov-kazakhstan\egov-kz-process-script.js" Link="Samples\egov-kz-process-script.js" LogicalName="Samples.egov-kz-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\burtgel-mongolia\burtgel-process-script.js" Link="Samples\burtgel-process-script.js" LogicalName="Samples.burtgel-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\hacienda-costa-rica\hacienda-process-script.js" Link="Samples\hacienda-process-script.js" LogicalName="Samples.hacienda-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\cbris-mauritius\cbris-process-script.js" Link="Samples\cbris-process-script.js" LogicalName="Samples.cbris-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\anaf-romania\anaf-process-script.js" Link="Samples\anaf-process-script.js" LogicalName="Samples.anaf-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\vkbo-belgium\vkbo-process-script.js" Link="Samples\vkbo-process-script.js" LogicalName="Samples.vkbo-process-script.js" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\..\src\ExternalSearch.Providers.RestApi\ExternalSearch.Providers.RestApi.csproj" />
