@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using CluedIn.ExternalSearch.Providers.RestApi.Helper;
 using CluedIn.ExternalSearch.Providers.RestApi.Models;
 using Jint;
 using Newtonsoft.Json;
@@ -64,6 +65,7 @@ public static class SampleScriptRunner
 
         engine
             .SetValue("log", new Action<object>(_ => { }))
+            .SetValue("stringEncoder", new StringEncodingHelper())
             .SetValue("cache", cache)
             .SetValue("vocabularies", vocabularies)
             .SetValue("http", http);

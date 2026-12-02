@@ -48,6 +48,14 @@
     <EmbeddedResource Include="..\..\..\docs\samples\sec-philippines\secph-process-script.js" Link="Samples\secph-process-script.js" LogicalName="Samples.secph-process-script.js" />
     <EmbeddedResource Include="..\..\..\docs\samples\wathq-saudi-arabia\wathq-process-script.js" Link="Samples\wathq-process-script.js" LogicalName="Samples.wathq-process-script.js" />
     <EmbeddedResource Include="..\..\..\docs\samples\ytj-finland\ytj-process-script.js" Link="Samples\ytj-process-script.js" LogicalName="Samples.ytj-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\recherche-entreprises-france\sirene-process-script.js" Link="Samples\sirene-process-script.js" LogicalName="Samples.sirene-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\ares-czech-republic\ares-process-script.js" Link="Samples\ares-process-script.js" LogicalName="Samples.ares-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\krs-poland\krs-process-script.js" Link="Samples\krs-process-script.js" LogicalName="Samples.krs-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\sec-edgar-united-states\edgar-process-script.js" Link="Samples\edgar-process-script.js" LogicalName="Samples.edgar-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\zefix-switzerland\zefix-process-script.js" Link="Samples\zefix-process-script.js" LogicalName="Samples.zefix-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\cro-ireland\cro-process-script.js" Link="Samples\cro-process-script.js" LogicalName="Samples.cro-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\bolagsverket-sweden\bolagsverket-process-script.js" Link="Samples\bolagsverket-process-script.js" LogicalName="Samples.bolagsverket-process-script.js" />
+    <EmbeddedResource Include="..\..\..\docs\samples\sudreg-croatia\sudreg-process-script.js" Link="Samples\sudreg-process-script.js" LogicalName="Samples.sudreg-process-script.js" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\..\src\ExternalSearch.Providers.RestApi\ExternalSearch.Providers.RestApi.csproj" />

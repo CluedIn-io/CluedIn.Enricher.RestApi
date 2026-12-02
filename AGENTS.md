@@ -17,8 +17,10 @@ behaviour you have to design around.
    constants at the top so users can change them.
 3. **Add tests** in `test/integration/Integration.Tests/Samples/<Service>ProcessScriptTests.cs`.
    Use `SampleScriptRunner` (it already does everything below, including the `{APIKey}`
-   replacement and Test connection's placeholder values and 2-second limit), and copy the pattern
-   in `BrregProcessScriptTests.cs` (no API key) or `KvkProcessScriptTests.cs` (API key).
+   replacement, the `stringEncoder` global, and Test connection's placeholder values and 2-second
+   limit), and copy the pattern in `BrregProcessScriptTests.cs` (no API key), `KvkProcessScriptTests.cs`
+   (API key), `ZefixProcessScriptTests.cs` (HTTP Basic auth) or `BolagsverketProcessScriptTests.cs`
+   (OAuth2 client credentials).
    `ViesProcessScriptTests.cs` predates the runner and does the same by hand:
    - Embed the script as a resource in the test project (`<EmbeddedResource ... LogicalName="Samples.<file>.js" />`),
      so the tests always run the published sample.
@@ -120,5 +122,11 @@ script in Node.
    **Process** them. Auto Mapping may also use a `name` column as the golden record name. When the
    enricher landing zone feature is off, there is no **Preview** tab and the results go straight
    onto the golden records.
+   To skip the manual Map and Process steps, create the enricher through the DataSource GraphQL
+   (`preparation.createEnricherV2`, served at `/datasource/graphql` behind the ingress) with
+   `enricherLandingZone.autoMap` and `autoSubmission` set to `true` and `vocabKeyPrefix` set to your
+   prefix; the results then go straight onto the golden records. Then run
+   `preparation.triggerEnrichment` on the server's UI GraphQL (`/api/ui/graphql`). Trigger it a few
+   seconds after posting clues: records that aren't indexed yet are skipped.
 4. Check that the result merged into the **existing** golden record: one record, with both its
    original source and the REST API source on its **Properties** page.
